@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>SERP Sim — Settings</title>
+  <link rel="stylesheet" href="options.css">
+</head>
+<body>
+  <div class="container">
+    <h1>SERP Sim Settings</h1>
+
+    <!-- Highlight Domains -->
+    <section>
+      <h2>Highlight Domains</h2>
+      <p class="desc">Domains to highlight in Google search results.</p>
+      <table id="domain-table">
+        <thead>
+          <tr>
+            <th>Domain</th>
+            <th>Label</th>
+            <th>Color</th>
+            <th></th>
+          </tr>
+        </thead>
+        <tbody id="domain-rows"></tbody>
+      </table>
+      <button id="btn-add-domain">+ Add domain</button>
+    </section>
+
+    <!-- Defaults -->
+    <section>
+      <h2>Defaults</h2>
+      <p class="desc">Default country and language for new searches.</p>
+      <div class="form-row">
+        <div class="field">
+          <label for="default-country">Country</label>
+          <select id="default-country"></select>
+        </div>
+        <div class="field">
+          <label for="default-language">Language</label>
+          <select id="default-language"></select>
+        </div>
+        <button id="btn-save-defaults" class="primary">Save defaults</button>
+      </div>
+    </section>
+
+    <!-- Sidebar -->
+    <section>
+      <h2>Sidebar</h2>
+      <p class="desc">How saved searches are sorted and displayed.</p>
+      <div class="form-row">
+        <div class="field">
+          <label for="sort-order">Sort groups by</label>
+          <select id="sort-order">
+            <option value="alpha">Alphabetical</option>
+            <option value="newest">Newest</option>
+            <option value="most-saved">Most saved searches</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="accordion-default">Accordions default</label>
+          <select id="accordion-default">
+            <option value="expanded">Expanded</option>
+            <option value="collapsed">Collapsed</option>
+          </select>
+        </div>
+        <button id="btn-save-sidebar" class="primary">Save</button>
+      </div>
+    </section>
+
+    <!-- Backup -->
+    <section>
+      <h2>Backup</h2>
+      <p class="desc">Export or import your saved searches as JSON.</p>
+      <div class="form-row">
+        <button id="btn-export">Export JSON</button>
+        <button id="btn-import">Import JSON</button>
+        <input type="file" id="file-import" accept=".json" hidden>
+      </div>
+    </section>
+
+    <div id="status" class="status hidden"></div>
+  </div>
+
+  <script src="options.js" type="module"></script>
+</body>
+</html>

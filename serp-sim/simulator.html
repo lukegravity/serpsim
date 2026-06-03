@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>SERP Sim</title>
+  <link rel="stylesheet" href="simulator.css">
+</head>
+<body>
+  <div id="results-area">
+    <div id="empty-state">
+      <p>Enter a search query and click <strong>PERFORM SEARCH</strong> to begin.</p>
+    </div>
+    <iframe id="results-frame" sandbox="allow-scripts allow-same-origin allow-forms allow-popups"></iframe>
+  </div>
+
+  <div id="sidebar">
+    <div class="header">
+      <span class="title">SERP SIM</span>
+    </div>
+
+    <div class="section">
+      <label class="label">Search query</label>
+      <input type="text" id="query" placeholder="Enter search query..." autofocus>
+
+      <div class="row">
+        <div class="field">
+          <label class="label">Country</label>
+          <select id="country"></select>
+        </div>
+        <div class="field">
+          <label class="label">Language</label>
+          <select id="language"></select>
+        </div>
+      </div>
+
+      <div class="row actions">
+        <button id="btn-run" class="btn-primary">PERFORM SEARCH</button>
+        <button id="btn-save" class="btn">SAVE</button>
+      </div>
+
+      <div id="label-row" class="label-row hidden">
+        <input type="text" id="label-input" placeholder="Label...">
+        <button id="btn-confirm-save" class="btn-sm btn-primary">Save</button>
+        <button id="btn-cancel-save" class="btn-sm">Cancel</button>
+      </div>
+    </div>
+
+    <div class="divider"></div>
+
+    <div class="section section-scroll">
+      <div class="section-header">
+        <span class="label">Saved Searches</span>
+      </div>
+      <div id="search-list"></div>
+    </div>
+
+    <div class="divider"></div>
+
+    <div class="section" id="highlights-section">
+      <div id="highlights"></div>
+    </div>
+
+    <div class="footer">
+      <button id="btn-settings" class="btn-sm">Settings</button>
+    </div>
+  </div>
+
+  <script src="simulator.js" type="module"></script>
+</body>
+</html>
